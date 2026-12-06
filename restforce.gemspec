@@ -10,7 +10,7 @@ Gem::Specification.new do |gem|
   gem.homepage      = "https://restforce.github.io/"
   gem.license       = "MIT"
 
-  gem.files         = `git ls-files`.split($OUTPUT_RECORD_SEPARATOR)
+  gem.files         = `git ls-files -- lib CHANGELOG.md LICENSE README.md`.split($OUTPUT_RECORD_SEPARATOR)
   gem.executables   = gem.files.grep(%r{^bin/}).map { |f| File.basename(f) }
   gem.name          = "restforce"
   gem.require_paths = ["lib"]
