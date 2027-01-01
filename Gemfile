@@ -12,8 +12,8 @@ gem 'faye' unless RUBY_PLATFORM == 'java'
 gem 'guard-rspec'
 gem 'guard-rubocop'
 gem 'jruby-openssl', platforms: :jruby
-# RuboCop no longer holds back json, so keep it on 2.x until json 3 is supported
-gem 'json', '~> 2.3'
+# Enable us to explicitly pick a json version when running tests
+gem 'json', ENV.fetch('JSON_VERSION', '~> 2.3')
 gem 'rake'
 gem 'rspec', '~> 3.13.0'
 gem 'rspec-collection_matchers', '~> 1.2.0'
