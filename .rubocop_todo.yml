@@ -70,7 +70,7 @@ Naming/MemoizedInstanceVariableName:
 # NamePrefixBlacklist: is_, has_, have_
 # NameWhitelist: is_a?
 # MethodDefinitionMacros: define_method, define_singleton_method
-Naming/PredicateName:
+Naming/PredicatePrefix:
   Exclude:
     - 'spec/**/*'
     - 'lib/restforce/collection.rb'

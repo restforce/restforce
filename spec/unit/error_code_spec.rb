@@ -9,7 +9,7 @@ describe Restforce::ErrorCode do
     let(:exception_classes) do
       described_class.constants.
         map { |constant_name| described_class.const_get(constant_name) }.
-        select { |constant| constant.is_a?(Class) }
+        grep(Class)
     end
 
     it "maps all defined exception classes to an error code" do

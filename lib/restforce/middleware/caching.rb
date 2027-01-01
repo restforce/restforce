@@ -30,6 +30,7 @@ module Restforce
     CACHEABLE_STATUS_CODES = [200, 203, 300, 301, 302, 404, 410].freeze
 
     extend Forwardable
+
     def_delegators :'Faraday::Utils', :parse_query, :build_query
 
     # Public: initialize the middleware.
