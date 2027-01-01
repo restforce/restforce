@@ -11,10 +11,7 @@
 require 'json'
 
 module Restforce
-  # rubocop:disable Style/ClassAndModuleChildren
   class Middleware::JsonResponse < Faraday::Middleware
-    # rubocop:enable Style/ClassAndModuleChildren
-
     # This is the only line that differs substantively from the version in
     # Faraday. In Faraday, this refers to a Faraday constant.
     CONTENT_TYPE = 'Content-Type'
