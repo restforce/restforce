@@ -6,9 +6,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # Normally, we only test the most recent patch version for any given minor version.
-        # For v2.0.x, we test v2.0.0 and v2.0.1 because v2.0.0 has a special behaviour where
-        # the Net::HTTP adapter is not included. See
+        # We only test the most recent patch version for any given minor version.
+        # Faraday v2.0.0 is excluded in the gemspec because it doesn't include the
+        # Net::HTTP adapter. See
         # https://github.com/lostisland/faraday/blob/main/UPGRADING.md#faraday-20.
         faraday_version:
           [
@@ -22,7 +22,6 @@ jobs:
             "1.8.0",
             "1.9.3",
             "1.10.3",
-            "2.0.0",
             "2.0.1",
             "2.1.0",
             "2.2.0",

@@ -10,6 +10,14 @@ Accordingly, we've dropped support for Ruby 3.1 and 3.2 in the Restforce library
 
 Before you update to Restforce 9.x, you'll need to switch to Ruby 3.3.0 or later. The current version of Ruby at the time of writing is 4.1.0.
 
+## Faraday v2.0.0 is no longer supported
+
+**Likelyhood of impact**: Low
+
+Faraday v2.0.0 doesn't load its Net::HTTP adapter, so Restforce has no default adapter to make requests with. Faraday v2.0.1 restored the adapter.
+
+The gemspec now excludes Faraday v2.0.0. If you're using it, update to v2.0.1 or later.
+
 # Upgrading from Restforce 7.x to 8.x
 
 ## Ruby 3.0 is no longer supported
