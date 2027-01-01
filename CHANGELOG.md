@@ -1,3 +1,17 @@
+## 9.0.0 (December 31, 2026)
+
+**This version contains breaking changes. For help with upgrading, see [`UPGRADING.md`](https://github.com/restforce/restforce/blob/main/UPGRADING.md).**
+
+- **⚠️ Drop support for Ruby 3.1 and 3.2**, since Ruby 3.1 and 3.2 have reached their end-of-life (@timrogers)
+- **⚠️ Drop support for `faraday` v2.0.0**, since it doesn't include the Net::HTTP adapter. Use v2.0.1 or later instead. (@timrogers)
+
+## 8.0.2 (December 31, 2026)
+
+- Support `json` v3 by passing JSON parser options as keyword arguments (@dduugg)
+- Fix `ArgumentError` when setting up a connection with `faraday` versions before v1.10 (@timrogers)
+- Only include runtime files in the packaged gem (@corsonknowles)
+- Allow `hashie` v6.x (@dependabot)
+
 ## 8.0.1 (December 29, 2025)
 
 * Allow `faraday-follow_redirects` v0.4.x and v0.5.x to unlock Ruby 4.0 compatibility

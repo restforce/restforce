@@ -27,7 +27,7 @@ Features include:
 
 Add this line to your application's Gemfile:
 
-    gem 'restforce', '~> 8.0.1'
+    gem 'restforce', '~> 9.0.0'
 
 And then execute:
 
