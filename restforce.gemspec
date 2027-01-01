@@ -29,6 +29,6 @@ Gem::Specification.new do |gem|
   gem.add_dependency 'faraday-follow_redirects', '< 0.6.0'
   gem.add_dependency 'faraday-multipart', '>= 1.0.0', '< 2.0.0'
   gem.add_dependency 'faraday-net_http', '< 4.0.0'
-  gem.add_dependency 'hashie', '>= 1.2.0', '< 6.0'
+  gem.add_dependency 'hashie', '>= 1.2.0', '< 7.0'
   gem.add_dependency 'jwt', ['>= 1.5.6']
 end
