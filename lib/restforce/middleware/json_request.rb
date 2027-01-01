@@ -22,10 +22,7 @@ module Restforce
   # to JSON MIME-type.
   #
   # Doesn't try to encode bodies that already are in string form.
-  # rubocop:disable Style/ClassAndModuleChildren
   class Middleware::JsonRequest < Faraday::Middleware
-    # rubocop:enable Style/ClassAndModuleChildren
-
     # This is the only line that differs substantively from the version in
     # Faraday. In Faraday, this refers to a Faraday constant.
     CONTENT_TYPE = 'Content-Type'

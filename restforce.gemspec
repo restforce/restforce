@@ -10,7 +10,8 @@ Gem::Specification.new do |gem|
   gem.homepage      = "https://restforce.github.io/"
   gem.license       = "MIT"
 
-  gem.files         = `git ls-files`.split($OUTPUT_RECORD_SEPARATOR)
+  gem.files         = `git ls-files -- lib CHANGELOG.md LICENSE README.md`.
+                      split($OUTPUT_RECORD_SEPARATOR)
   gem.executables   = gem.files.grep(%r{^bin/}).map { |f| File.basename(f) }
   gem.name          = "restforce"
   gem.require_paths = ["lib"]
@@ -28,6 +29,6 @@ Gem::Specification.new do |gem|
   gem.add_dependency 'faraday-follow_redirects', '< 0.6.0'
   gem.add_dependency 'faraday-multipart', '>= 1.0.0', '< 2.0.0'
   gem.add_dependency 'faraday-net_http', '< 4.0.0'
-  gem.add_dependency 'hashie', '>= 1.2.0', '< 6.0'
+  gem.add_dependency 'hashie', '>= 1.2.0', '< 7.0'
   gem.add_dependency 'jwt', ['>= 1.5.6']
 end

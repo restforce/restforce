@@ -72,3 +72,12 @@ Naming/FileName:
 
 Lint/UriEscapeUnescape:
   Enabled: false
+
+# Keep defining error classes with `Class.new`
+Style/EmptyClassDefinition:
+  Enabled: false
+
+# `update!` and `destroy!` return true but are public API, so can't be renamed
+Naming/PredicateMethod:
+  Exclude:
+    - lib/restforce/concerns/api.rb

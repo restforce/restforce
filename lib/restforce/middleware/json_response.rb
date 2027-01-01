@@ -11,20 +11,19 @@
 require 'json'
 
 module Restforce
-  # rubocop:disable Style/ClassAndModuleChildren
   class Middleware::JsonResponse < Faraday::Middleware
-    # rubocop:enable Style/ClassAndModuleChildren
-
     # This is the only line that differs substantively from the version in
     # Faraday. In Faraday, this refers to a Faraday constant.
     CONTENT_TYPE = 'Content-Type'
 
-    def initialize(app = nil, _options = {}, parser_options: nil,
-                   content_type: /\bjson$/, preserve_raw: false)
+    # Faraday versions before v1.10.0 don't forward keyword arguments to
+    # middleware on Ruby 3+, so options may arrive as a positional hash.
+    def initialize(app = nil, legacy_options = nil, **options)
+      options = (legacy_options || {}).merge(options)
       super(app)
-      @parser_options = parser_options
-      @content_types = Array(content_type)
-      @preserve_raw = preserve_raw
+      @parser_options = options[:parser_options]
+      @content_types = Array(options.fetch(:content_type, /\bjson$/))
+      @preserve_raw = options.fetch(:preserve_raw, false)
     end
 
     #
@@ -59,7 +58,7 @@ module Restforce
     end
 
     def parse(body)
-      ::JSON.parse(body, @parser_options || {}) unless body.strip.empty?
+      ::JSON.parse(body, **(@parser_options || {})) unless body.strip.empty?
     end
 
     def parse_response?(env)
