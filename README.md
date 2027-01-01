@@ -37,8 +37,9 @@ Or install it yourself as:
 
     $ gem install restforce
 
-**As of version 8.0.0, this gem is only compatible with Ruby 3.1.0 and later.** If you're using an earlier Ruby version:
+**As of version 9.0.0, this gem is only compatible with Ruby 3.3.0 and later.** If you're using an earlier Ruby version:
 
+- for Ruby 3.1 and 3.2, use version 8.0.1 or earlier
 - for Ruby 3.0, use version 7.6.0 or earlier
 - for Ruby 2.7, use version 6.2.4 or earlier
 - for Ruby 2.6, use version 5.3.1 or earlier
