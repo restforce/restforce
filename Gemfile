@@ -13,7 +13,7 @@ gem 'guard-rspec'
 gem 'guard-rubocop'
 gem 'jruby-openssl', platforms: :jruby
 # RuboCop no longer holds back json, so keep it on 2.x until json 3 is supported
-gem 'json', '~> 2.3'
+gem 'json', '~> 3.3'
 gem 'rake'
 gem 'rspec', '~> 3.13.0'
 gem 'rspec-collection_matchers', '~> 1.2.0'
